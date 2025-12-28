@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Katalog Undangan Digital</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#f4f4f4;
+}
+
+h1{
+  text-align:center;
+  padding:20px 10px;
+}
+
+.container{
+  max-width:900px;
+  margin:auto;
+  padding:10px;
+}
+
+/* CARD */
+.card{
+  background:#fff;
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 6px 16px rgba(0,0,0,.12);
+  display:flex;
+  margin-bottom:15px;
+}
+
+/* IMAGE */
+.card img{
+  width:140px;
+  height:200px;
+  object-fit:cover;
+}
+
+/* INFO */
+.info{
+  padding:14px;
+  flex:1;
+}
+
+.info h3{
+  margin:0 0 6px;
+}
+
+.type{
+  font-size:14px;
+  color:#555;
+  line-height:1.6;
+}
+
+/* BUTTON */
+.actions{
+  display:flex;
+  gap:10px;
+  margin-top:12px;
+}
+
+.actions a{
+  text-decoration:none;
+  padding:8px 14px;
+  border-radius:20px;
+  font-size:14px;
+  color:white;
+}
+
+.demo{
+  background:#555;
+}
+
+.wa{
+  background:#25D366;
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+  .card{
+    flex-direction:column;
+  }
+  .card img{
+    width:100%;
+    height:240px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Katalog Undangan Digital</h1>
+
+<div class="container">
+
+  <!-- TEMA 1 -->
+  <div class="card">
+    <img src="tema1.jpg">
+    <div class="info">
+      <h3>Tema Elegant Video</h3>
+      <div class="type">
+        Jenis: <b>Video Undangan</b><br>
+        Format: Portrait 9:16<br>
+        Musik: Dari video<br>
+        Cocok: Pernikahan modern
+      </div>
+
+      <div class="actions">
+        <a class="demo" href="/tema1" target="_blank">Lihat Demo</a>
+        <a class="wa"
+           href="https://wa.me/62882006789295?text=Halo%20kak,%20saya%20tertarik%20Tema%20Elegant%20Video"
+           target="_blank">
+           Pesan WA
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- TEMA 2 -->
+  <div class="card">
+    <img src="tema2.jpg">
+    <div class="info">
+      <h3>Tema Jawa Mewah</h3>
+      <div class="type">
+        Jenis: <b>Web + Video</b><br>
+        Format: Portrait<br>
+        Musik: Autoplay<br>
+        Cocok: Adat Jawa
+      </div>
+
+      <div class="actions">
+        <a class="demo" href="/tema2" target="_blank">Lihat Demo</a>
+        <a class="wa"
+           href="https://wa.me/62882006789295?text=Halo%20kak,%20saya%20mau%20Tema%20Jawa%20Mewah"
+           target="_blank">
+           Pesan WA
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- TEMA 3 -->
+  <div class="card">
+    <img src="tema3.jpg">
+    <div class="info">
+      <h3>Tema Video Simple</h3>
+      <div class="type">
+        Jenis: <b>Video Undangan</b><br>
+        Format: Portrait<br>
+        Durasi: ±1 menit<br>
+        Cocok: Simple & elegan
+      </div>
+
+      <div class="actions">
+        <a class="demo" href="/tema3" target="_blank">Lihat Demo</a>
+        <a class="wa"
+           href="https://wa.me/62882006789295?text=Halo%20kak,%20saya%20mau%20Tema%20Video%20Simple"
+           target="_blank">
+           Pesan WA
+        </a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
